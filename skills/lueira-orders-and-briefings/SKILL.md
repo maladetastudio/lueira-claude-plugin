@@ -3,7 +3,7 @@ name: lueira-orders-and-briefings
 description: Answer questions about bookings, orders, payments and documents, and prepare staff briefings, reading money, dates, centers and locations the way Lueira stores them.
 ---
 
-Orders are read-only here: this skill finds, explains and summarises, it never creates, edits, refunds or cancels an order. If the user wants a change, tell them it is done in the admin (or, on Lueira's admin MCP, through a proposal the member confirms).
+This skill finds, explains and summarises orders; it does not create, edit, refund or cancel them. If the user wants a change, tell them it is done in the admin (or, on Lueira's admin MCP, through a proposal the member confirms).
 
 Find the order first. `list_orders` (filters combine with AND) or `search` give the id; `get_order` gives reference, status, price, retention and commission, and `list_order_items` explains what the total is made of (each line has a price, a final price after discounts and a VAT rate). Never explain an order total from memory.
 

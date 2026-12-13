@@ -3,16 +3,23 @@
 Lueira workflows for Claude, on top of the Lueira connector. [Lueira](https://lueira.com/en/) is the booking and
 operations platform for activity businesses such as ski schools, surf schools and diving centers.
 
-The plugin adds three skills and connects Claude to the hosted Lueira MCP server:
+The plugin adds eight skills and connects Claude to the hosted Lueira MCP server. Some of the tools those skills
+use change data or send email, as described in "What the connected tools can do" below.
 
 | Skill | What it does |
 |-------|--------------|
 | `lueira-business-report` | Business reports on orders, bookings, rental stock and instructors |
-| `lueira-customer-management` | Find customers, inspect their orders and booking details, and manage customer records |
-| `lueira-catalog-inventory` | Browse and manage products, pricing, partners, instructors and inventory |
+| `lueira-orders-and-briefings` | Answer questions about bookings, orders, payments and documents, and prepare staff briefings |
+| `lueira-customer-management` | Find customers, inspect their orders and booking details, and create, update or delete customer records |
+| `lueira-catalog-inventory` | Browse, create, change and delete products, pricing and stock |
+| `lueira-courses-and-groups` | Create and change courses, groups, days, capacity and instructors per session |
+| `lueira-partners-and-commissions` | Create and change partners, partner groups, catalogs and commissions, and report their sales |
+| `lueira-instructors-and-staffing` | Manage instructors, qualifications and availability |
+| `lueira-product-forms` | Create and change the forms customers fill in at checkout or check-in |
 
-Access stays within the connected business and the permissions you grant. Management actions are limited to
-the features enabled for your business.
+Everything runs against the one Lueira business you connect, within the permissions you grant. Management
+actions are limited to the features enabled for that business. Marketing emails go to that business's customers,
+so the content you approve leaves the account.
 
 The plugin does not create, change or cancel orders or bookings, charge cards, take payments, or process
 purchases.
@@ -63,8 +70,8 @@ when you first use the connector.
   this configuration.
 - `.mcp.json` declares one remote MCP server, `https://api.lueira.com/api/v1/mcp`. Claude connects to it with
   OAuth, so no password, token or API key is stored in the plugin.
-- The skills only guide how Claude uses the tools that server exposes. Data goes to Lueira's servers through
-  that connection and nowhere else.
+- The skills only guide how Claude uses the tools that server exposes. Reads and changes go to Lueira's servers
+  through that connection, and emails you approve are sent by Lueira to the recipients you choose.
 
 ## Support and policies
 

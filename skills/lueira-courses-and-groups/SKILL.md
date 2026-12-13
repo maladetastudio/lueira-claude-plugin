@@ -22,4 +22,4 @@ Be careful with edits. `update_course` replaces whole lists (price matrix, addon
 
 Deletes are guarded for a reason: a group, a session or a day cannot be deleted while it has active bookings, and deleting a course keeps its bookings without cancelling them. Always name the exact course, group or day and get the user's yes before any delete; never delete to get past a refusal.
 
-Bookings are read-only here: `list_course_bookings` gives groups, participant counts, days and price, without names. Use `generate_course_briefing` for the participants of one group session (staff only).
+This skill does not create or change bookings: `list_course_bookings` gives groups, participant counts, days and price, without names. Use `generate_course_briefing` for the participants of one group session (staff only).
