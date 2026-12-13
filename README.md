@@ -14,7 +14,29 @@ The plugin adds three skills and connects Claude to the hosted Lueira MCP server
 Access stays within the connected business and the permissions you grant. Management actions are limited to
 the features enabled for your business.
 
-The plugin does not create, change or cancel orders or bookings, register payments, or process purchases.
+The plugin does not create, change or cancel orders or bookings, charge cards, take payments, or process
+purchases.
+
+## What the connected tools can do
+
+The hosted Lueira server behind the connector has read tools and management tools. Claude can only use the
+ones your account's role and the permissions you approve allow, and sensitive groups (for example marketing,
+finance, HR and file upload) need their own opt-in permission. Tools that change data are marked as such, so
+Claude asks you before running them. In plain words, the tools can:
+
+- **Send**: send, schedule or cancel marketing emails to customer groups (`create_email_send`,
+  `send_email_send`, `schedule_email_send`, `cancel_email_send`), including test sends to an address you give.
+  No other message is sent on your behalf.
+- **Publish**: change what shows in your online store (storefront product blocks, navigation, a product's
+  online-store visibility) and edit the replies, summary and suggestions the Lueira customer assistant uses.
+- **Delete**: delete catalogue items (activities, products, categories, seasons, locations, meeting points),
+  customers' relatives, files and saved bank accounts, partners, instructors, courses and sessions, discount
+  codes and reply templates.
+- **Pay and money settings**: create, edit or delete payment methods, change pass fee rules, and create, edit,
+  expire or revoke gift vouchers. These tools do not charge a card, take or refund a payment, or issue an invoice.
+- **Change access**: none. The tools cannot invite or remove users, change roles, or create API keys.
+
+If you only want to read data, approve the read permissions and decline the write ones.
 
 ## Install
 
@@ -37,7 +59,7 @@ when you first use the connector.
 
 ## What the plugin runs and sends
 
-- It contains no hooks, scripts, executables or bundled packages: only the skill instructions, the logo and
+- It contains no hooks, scripts, executables or bundled packages: only the skill instructions, the icon and
   this configuration.
 - `.mcp.json` declares one remote MCP server, `https://api.lueira.com/api/v1/mcp`. Claude connects to it with
   OAuth, so no password, token or API key is stored in the plugin.

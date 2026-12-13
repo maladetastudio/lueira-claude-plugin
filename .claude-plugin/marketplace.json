@@ -11,7 +11,7 @@
     {
       "name": "lueira",
       "source": "./",
-      "description": "Read Lueira business data, manage customers and the catalogue, and adjust shop stock through the Lueira MCP server."
+      "description": "Read Lueira business data, manage customers, the catalogue and stock, and send marketing emails or delete and publish records through the Lueira MCP server, with your approval."
     }
   ]
 }

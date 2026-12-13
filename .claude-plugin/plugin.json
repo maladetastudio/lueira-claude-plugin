@@ -1,7 +1,8 @@
 {
   "name": "lueira",
-  "version": "0.1.14271",
-  "description": "Read Lueira business data, manage customers and the catalogue, and adjust shop stock through the Lueira MCP server.",
+  "version": "0.1.14321",
+  "description": "Read Lueira business data, manage customers, the catalogue and stock, and send marketing emails or delete and publish records through the Lueira MCP server, with your approval.",
+  "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "Lueira",
     "url": "https://lueira.com"
