@@ -47,7 +47,9 @@ Claude can ask you before running them, depending on your settings. In plain wor
 - **Pay and money settings**: no tool charges a card, records or refunds a payment, or issues an invoice. Tools can
   change what people pay or earn: prices, VAT types, pass fees, discounts (customer and group discounts apply
   automatically), partner commissions, instructor pay rates, payment methods, saved bank accounts and cash floats.
-  They can create gift vouchers that are redeemable without a payment, and expire or revoke them.
+  They can also change how a payment or refund already recorded is split across the items of its order
+  (`set_payment_allocations`), which moves no money and replaces the previous split. They can create gift
+  vouchers that are redeemable without a payment, and expire or revoke them.
 - **Change access**: adding an instructor, or changing their email, lets that address sign in to the instructor app.
   Deleting an instructor, partner or customer ends their access. Tools can create a link to a boat departure that
   shows participants' personal data to anyone who has it, for up to 7 days, and short-lived file download links. They
