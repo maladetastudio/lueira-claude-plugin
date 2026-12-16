@@ -1,6 +1,6 @@
 ---
 name: lueira-partners-and-commissions
-description: Set up distribution partners and partner groups, their catalogs and commissions, and report what they sold and were invoiced.
+description: Set up distribution partners and partner groups, their catalogs and commissions, and report what they sold and were invoiced. Can change commissions and delete partners, which ends their portal login.
 ---
 
 A partner is a distribution channel that sells the business's products and earns a commission. Partners can belong to a partner group that shares a catalog and a default commission. Read first: `list_partners` (filter by `q` or `partner_group_id`), `get_partner`, `list_partner_groups`, `get_partner_group`, `list_partner_catalog_items`.

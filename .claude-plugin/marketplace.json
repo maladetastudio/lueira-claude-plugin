@@ -11,7 +11,7 @@
     {
       "name": "lueira",
       "source": "./",
-      "description": "Read Lueira business data, manage customers, the catalogue and stock, and send marketing emails or delete and publish records through the Lueira MCP server, with your approval."
+      "description": "Read and manage your Lueira business. The connected tools can send marketing emails, publish to your online store, delete records, change prices and payment settings, and give or end instructor, partner and customer access. They never charge cards or issue invoices."
     }
   ]
 }

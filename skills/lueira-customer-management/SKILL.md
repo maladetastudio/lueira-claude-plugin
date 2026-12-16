@@ -1,6 +1,6 @@
 ---
 name: lueira-customer-management
-description: Find, create or update customer records in the connected Lueira business, resolving duplicates and ambiguous identities before writing.
+description: Find, create, update or delete customer records in the connected Lueira business, resolving duplicates and ambiguous identities before writing. Deleting a customer also ends their customer portal access.
 ---
 
 Use Lueira's current customer-tool schemas and the tenant connection already selected by the user. Permissions come from that connection, not from a tenant ID supplied in conversation.

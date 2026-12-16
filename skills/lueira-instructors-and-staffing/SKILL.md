@@ -1,6 +1,6 @@
 ---
 name: lueira-instructors-and-staffing
-description: Manage instructors, qualifications and availability, and find who can teach, without exposing pay, tax or contract data beyond what the member is allowed to see.
+description: Manage instructors, qualifications and availability, and find who can teach, without exposing pay, tax or contract data beyond what the member is allowed to see. Adding an instructor lets their email sign in to the instructor app; deleting one ends that access.
 ---
 
 Find people with `list_instructors` (filters combine with AND: `q`, `activity_id`, `qualification_id`, `language`, `is_active`; by default only active ones) and `get_instructor`. A type is INSTRUCTOR, EMPLOYEE or CREW. Crew can be listed but cannot be assigned to course sessions or ranked for products.

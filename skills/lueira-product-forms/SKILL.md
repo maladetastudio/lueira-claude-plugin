@@ -1,6 +1,6 @@
 ---
 name: lueira-product-forms
-description: Help a Lueira tenant build, review and change the forms customers fill in at checkout, check-in or per participant, and see which products use them.
+description: Help a Lueira tenant build, review, change and delete the forms customers fill in at checkout, check-in or per participant, and see which products use them. Changes apply to live forms.
 ---
 
 Discover the available Lueira product form tools and read their schemas before choosing an operation. The MCP exposes different tools according to the connected tenant's scopes, so a missing write tool means the connection can only read forms.

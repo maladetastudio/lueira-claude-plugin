@@ -3,8 +3,9 @@
 Lueira workflows for Claude, on top of the Lueira connector. [Lueira](https://lueira.com/en/) is the booking and
 operations platform for activity businesses such as ski schools, surf schools and diving centers.
 
-The plugin adds eight skills and connects Claude to the hosted Lueira MCP server. Some of the tools those skills
-use change data or send email, as described in "What the connected tools can do" below.
+The plugin adds eight skills and connects Claude to the hosted Lueira MCP server. That server's tools can send
+marketing emails, publish to your online store, delete records, change prices and payment settings, and give or end
+people's access. See [What the connected tools can do](#what-the-connected-tools-can-do).
 
 | Skill | What it does |
 |-------|--------------|
@@ -29,19 +30,28 @@ purchases.
 The hosted Lueira server behind the connector has read tools and management tools. Claude can only use the
 ones your account's role and the permissions you approve allow, and sensitive groups (for example marketing,
 finance, HR and file upload) need their own opt-in permission. Tools that change data are marked as such, so
-Claude asks you before running them. In plain words, the tools can:
+Claude can ask you before running them, depending on your settings. In plain words, the tools can:
 
-- **Send**: send, schedule or cancel marketing emails to customer groups (`create_email_send`,
-  `send_email_send`, `schedule_email_send`, `cancel_email_send`), including test sends to an address you give.
-  No other message is sent on your behalf.
-- **Publish**: change what shows in your online store (storefront product blocks, navigation, a product's
-  online-store visibility) and edit the replies, summary and suggestions the Lueira customer assistant uses.
-- **Delete**: delete catalogue items (activities, products, categories, seasons, locations, meeting points),
-  customers' relatives, files and saved bank accounts, partners, instructors, courses and sessions, discount
-  codes and reply templates.
-- **Pay and money settings**: create, edit or delete payment methods, change pass fee rules, and create, edit,
-  expire or revoke gift vouchers. These tools do not charge a card, take or refund a payment, or issue an invoice.
-- **Change access**: none. The tools cannot invite or remove users, change roles, or create API keys.
+- **Send**: email marketing campaigns to your customers, now or scheduled, and test emails to any address you give
+  (`send_email_send`, `schedule_email_send`, `test_email_send`). A sent campaign cannot be recalled. Some changes also
+  trigger automatic messages: assigning an instructor to a group lesson session can notify their phone, and moving a
+  session reschedules customer reminders. Changes can also update connected marketplaces, your marketing provider and
+  your own webhooks.
+- **Publish**: show or hide products, activities and locations in your online store; change its navigation, catalogue
+  groups and product blocks; publish help-center articles; change the replies your customer assistant sends; upload
+  public images. New catalogue groups and example packs are visible straight away.
+- **Delete**: customers and their relatives, files and bank accounts; products, packages, prices, stock, courses and
+  sessions; instructors, partners and groups; locations, activities, boats, payment methods and VAT types; discount
+  codes, forms, articles and reply templates. Treat every deletion as permanent. Orders, payments and invoices cannot
+  be deleted.
+- **Pay and money settings**: no tool charges a card, records or refunds a payment, or issues an invoice. Tools can
+  change what people pay or earn: prices, VAT types, pass fees, discounts (customer and group discounts apply
+  automatically), partner commissions, instructor pay rates, payment methods, saved bank accounts and cash floats.
+  They can create gift vouchers that are redeemable without a payment, and expire or revoke them.
+- **Change access**: adding an instructor, or changing their email, lets that address sign in to the instructor app.
+  Deleting an instructor, partner or customer ends their access. Tools can create a link to a boat departure that
+  shows participants' personal data to anyone who has it, for up to 7 days, and short-lived file download links. They
+  cannot manage admin users or roles, or create API keys.
 
 If you only want to read data, approve the read permissions and decline the write ones.
 
@@ -71,7 +81,7 @@ when you first use the connector.
 - `.mcp.json` declares one remote MCP server, `https://api.lueira.com/api/v1/mcp`. Claude connects to it with
   OAuth, so no password, token or API key is stored in the plugin.
 - The skills only guide how Claude uses the tools that server exposes. Reads and changes go to Lueira's servers
-  through that connection, and emails you approve are sent by Lueira to the recipients you choose.
+  through that connection. Marketing campaigns go out through the email provider connected to your Lueira account.
 
 ## Support and policies
 

@@ -1,6 +1,6 @@
 ---
 name: lueira-courses-and-groups
-description: Build and maintain courses (cursillos) with their criteria, groups, days, capacity and per-session instructors, in the order that keeps existing bookings safe.
+description: Build and maintain courses (cursillos) with their criteria, groups, days, capacity and per-session instructors, in the order that keeps existing bookings safe. Can publish a course to the online store and delete courses, groups and days.
 ---
 
 A course (cursillo) is a multi-day lesson sold for a season. Each participant joins a group and books a number of days. The groups come from segmentation criteria (for example age ranges and levels): 2 age values times 3 levels gives 6 groups. Read what exists first: `list_courses`, `get_course` (settings, groups with their criterion values, a summary of the days), `list_segmentation_criteria`.

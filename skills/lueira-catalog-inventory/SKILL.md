@@ -1,6 +1,6 @@
 ---
 name: lueira-catalog-inventory
-description: Help a Lueira tenant inspect its catalogue, pricing and inventory and make requested supported changes to specific products or stock.
+description: Help a Lueira tenant inspect its catalogue, pricing and inventory and make requested changes to specific products or stock, including changing prices, publishing products to the online store and deleting them.
 ---
 
 Discover the available Lueira product, pricing and inventory tools and read their schemas before choosing an operation. The MCP exposes different tools according to the connected tenant's scopes and features: product reads and writes need `products:read` and `products:write`, stock reads and writes need `inventory:read` and `inventory:write`.
