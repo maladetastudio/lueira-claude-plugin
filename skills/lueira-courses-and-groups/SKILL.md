@@ -12,7 +12,7 @@ Set a course up in this order, checking the result of each step:
 4. `generate_course_groups` syncs the groups to every combination of the selected values. A group whose combination is still selected keeps its id and settings.
 5. `generate_course_sessions` adds days: one session per chosen weekday from the season's first to last date, in the tenant's timezone. Days that already have a session are skipped, so running it again is safe.
 
-Pricing: a course in CALENDAR pricing mode is priced by the season of the booked dates, from a course pricing calendar (see the pricing skill if available). Changing a course's season dates does not move existing days.
+Pricing: a course in CALENDAR pricing mode is priced by the season of the booked dates, from a course pricing calendar (see lueira-pricing). Changing a course's season dates does not move existing days.
 
 Capacity is set on the course (`update_course`: a fixed maximum and/or an instructor ratio, both applying to every group) plus an optional cap per course day across all groups (`set_course_sessions_max_participants`, up to 100 days at once). Groups and group sessions carry no capacity of their own. A cap may be set below what is already booked: existing bookings stay and no new one fits until the day frees up. Check `get_course_occupancy` (capacity, booked and starting that day, per group column) before and after.
 

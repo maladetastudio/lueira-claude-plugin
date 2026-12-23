@@ -3,7 +3,7 @@
 Lueira workflows for Claude, on top of the Lueira connector. [Lueira](https://lueira.com/en/) is the booking and
 operations platform for activity businesses such as ski schools, surf schools and diving centers.
 
-The plugin adds eight skills and connects Claude to the hosted Lueira MCP server. That server's tools can send
+The plugin adds 14 skills and connects Claude to the hosted Lueira MCP server. That server's tools can send
 marketing emails, publish to your online store, delete records, change prices and payment settings, and give or end
 people's access. See [What the connected tools can do](#what-the-connected-tools-can-do).
 
@@ -13,10 +13,16 @@ people's access. See [What the connected tools can do](#what-the-connected-tools
 | `lueira-orders-and-briefings` | Answer questions about bookings, orders, payments and documents, and prepare staff briefings |
 | `lueira-customer-management` | Find customers, inspect their orders and booking details, and create, update or delete customer records |
 | `lueira-catalog-inventory` | Browse, create, change and delete products, pricing and stock |
+| `lueira-pricing` | Set up and change prices for lessons, packages, courses and rental, by season and by group size |
+| `lueira-rental-setup` | Set up rental products, sizes, units, barcodes and packs, and check opening hours |
+| `lueira-online-store` | Organise the store menu, catalog groups, visibility and blocked days, and find out why customers cannot book |
 | `lueira-courses-and-groups` | Create and change courses, groups, days, capacity and instructors per session |
 | `lueira-partners-and-commissions` | Create and change partners, partner groups, catalogs and commissions, and report their sales |
 | `lueira-instructors-and-staffing` | Manage instructors, qualifications and availability |
 | `lueira-product-forms` | Create and change the forms customers fill in at checkout or check-in |
+| `lueira-marketing-and-messages` | Prepare customer groups and email campaigns, email templates, and the articles and replies the customer assistant uses |
+| `lueira-finance` | Answer questions about payments, VAT and documents, and change cash floats and payment splits |
+| `lueira-how-to-answers` | Answer how Lueira works from its own guides |
 
 Everything runs against the one Lueira business you connect, within the permissions you grant. Management
 actions are limited to the features enabled for that business. Marketing emails go to that business's customers,
